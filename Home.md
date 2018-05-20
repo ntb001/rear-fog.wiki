@@ -15,7 +15,7 @@ The goal is to add a [Euro-spec rear fog light](https://en.wikipedia.org/wiki/Au
 * [Debouncing Library](https://github.com/thomasfredericks/Bounce2)
 
 ## Sub-projects
-1. Replacing the stalk
+1. [Replacing the stalk](Stalk)
 2. Learning the CAN codes
 3. Installing the instrument panel indicator
 4. Installing the light/reflector
