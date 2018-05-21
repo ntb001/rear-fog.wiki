@@ -1,6 +1,6 @@
 # Replacing the Lighting and Turn Signal Stalk
 
-The first step was discovering that there is an OEM light stalk with the correct functions.
+The first step to this whole project was discovering that there is an OEM light stalk with the rear fog function.
 
 ![Light Control Stalk](stalk_ad.jpg)
 
@@ -12,16 +12,14 @@ The Russian 2013 Crosstour has the same interior but meets Euro-spec. The light 
 
 ![New and old stalks](2stalks.jpg)
 
-The new stalk can access the rear fog function from two different positions, but both use the same output pin. This one additional pin compared to the original stalk shorts to ground when the switch is activated.
+The new stalk can access the rear fog function from two different positions, but both use the same output pin. The pin shorts to ground when the switch is activated. Both positions are an impulse switch, meaning the switch snaps back after each use.
 
 ![New stalk pins](stalk_pins.jpg)
 
-The blue wire for the rear fog switch.
-
-Both positions are an impulse switch, meaning the switch snaps back after each use.
+The blue wire is for the rear fog switch.
 
 ## Installation
 
 To remove the stalk, remove the steering column cover. [This forum](http://www.v6performance.net/forums/9th-generation-honda-accord-2013/228250-2013-honda-accord-diy-product-review-videos.html) provided lots of help and inspiration for this project including [this tutorial](http://www.youtube.com/watch?v=uCDnnKk_pGw).
 
-Add a wire to the blank slot in the harness and run it to the center console where the controller will live.
+Add a wire to the blank slot in the harness and run it to the center console where the controller will live. Snap the new stalk into the bracket and connect the wiring harness.
