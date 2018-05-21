@@ -17,7 +17,7 @@ The goal is to add a [Euro-spec rear fog light](https://en.wikipedia.org/wiki/Au
 
 ## Sub-projects
 1. [Replacing the stalk](Stalk)
-2. Learning the CAN codes
+2. [Learning the CAN codes](Can-bus)
 3. Installing the instrument panel indicator
 4. Installing the light/reflector
 5. Final controller
