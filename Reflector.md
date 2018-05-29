@@ -1,5 +1,7 @@
 # Installing the LED reflector
 
+![Rear reflector illuminated](rear.jpg)
+
 The rear fog light will replace the passive rear bumper reflector on the driver's side. The exLED LED Reflector comes fully assembled and an exact fit to the passive reflector. [This tutorial](https://www.youtube.com/watch?v=WYxVujfUPHg) covers the removal and installation of the reflector (again, from [this excellent forum](http://www.v6performance.net/forums/9th-generation-honda-accord-2013/228250-2013-honda-accord-diy-product-review-videos.html)).
 
 A small hole needs to be drilled through the plastic bumper for the wire. After that, there are periodic holes in the trunk plugged with rubber caps, including one directly under the taillights, to get the wire into the body of the car.
