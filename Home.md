@@ -20,4 +20,4 @@ The goal is to add a [Euro-spec rear fog light](https://en.wikipedia.org/wiki/Au
 2. [Learning the CAN codes](Can-bus)
 3. [Installing the instrument panel indicator](Instrument-panel)
 4. [Installing the light/reflector](Reflector)
-5. Final controller
+5. [Final controller](Controller)
