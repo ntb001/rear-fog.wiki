@@ -27,6 +27,10 @@ The following codes were identified using the Excel method. The table shows thre
 
 We only need to focus on one ID since 0xAF81110 provides comprehensive state data.
 
+## Dimmer Codes
+
+Excel identified 0x12F85450 as the ID which varied with the dimmer. The 1st and 6th bytes in the data packet match. Values vary from 0x41 to 0x55 before jumping to 0xD6 when the max/no-dimmer setting is reached.
+
 ## Writing to the CAN Bus
 
 Initially, I wrote *[lights_control](../tree/master/lights_control)* in hopes of illuminating the rear fog indicator light on the IP by sending the correct code. Testing all possible data values for ID 0xAF81110 did reveal a headlight error indicator at 00 00 00 00 00 40, but no rear fog. This is actually a good thing, since the program also revealed another problem with writing to the bus: the codes are overwritten by the original codes causing the indicator lights to flash. However, *lights_control* is valuable in that it confirms our understanding of the codes.
