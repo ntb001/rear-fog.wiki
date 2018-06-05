@@ -31,4 +31,4 @@ The switch might not immediately make steady contact, causing the pin's reading 
 
 ## The Code
 
-The code *rear_fog* combines all of these inputs, outputs, and logic. Global variables track the state of the headlights, dimmer, and the rear fog. The main loop checks the CAN bus for new messages, processing messages from the headlights or dimmer. Then the loop checks the state of the switch. Finally, the IP indicator and relay outputs are set.
+The code *[rear_fog](../tree/master/rear_fog)* combines all of these inputs, outputs, and logic. Global variables track the state of the headlights, dimmer, and the rear fog. The main loop checks the CAN bus for new messages, processing messages from the headlights or dimmer. Then the loop checks the state of the switch. Finally, the IP indicator and relay outputs are set.
