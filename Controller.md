@@ -17,9 +17,9 @@ The controller needs to listen for the switch signal and activate the light and 
 
 ![Schematic](schem.png)
 
-The CAN bus shield attaches to the Arduino. CAN high and low connect to the shield. The shield leaves pins D4-D8 unused, among others ([CAN-BUS Wiki](http://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/#hardware-overview)).
+The CAN bus shield attaches to the Arduino. CAN high and low connect to the shield. The shield leaves pins 4-8 unused, among others ([CAN-BUS Wiki](http://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/#hardware-overview)).
 
-To dim the indicator, we need to use one of the Arduino's PWM output pins: 3, 5, 6, 9, 10, 11 ([Arduino Pin Mapping](https://www.arduino.cc/en/Hacking/PinMapping168)). We choose 5.
+To dim the indicator, we need to use one of the Arduino's PWM output pins: 3, 5, 6, 9, 10, 11 ([Arduino Pin Mapping](https://www.arduino.cc/en/Hacking/PinMapping168)). Of those, only 5 and 6 are unused by the shield. We choose 5.
 
 The rear fog lamp runs on the car's 12V and draws more current than [can pass through the Arduino](https://playground.arduino.cc/Main/ArduinoPinCurrentLimitations) anyway. A relay is used to convert Arduino's 5V low current output to the car's 12V high current. The relay can run on any digital output pin. We choose 7. The relay cannot be directly attached to the pin, we need to build a [relay control circuit](https://circuitdigest.com/microcontroller-projects/arduino-relay-control) or buy one already built.
 
