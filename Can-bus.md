@@ -6,7 +6,11 @@ A message on a CAN bus has two parts: an ID up to 29 bits in length and up to 8 
 
 ## Reading the CAN BUS
 
-The B-CAN has a connection point on the driver's side fuse panel. From here, connect CAN-H and CAN-L to the shield. More documentation for the shield is available on the  [Seeed Wiki](http://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/).
+The B-CAN has a connection point on the driver's side fuse panel. "Optional Connector B" is an unused 3-pin connector at the top of the fuse panel. CAN-H is pin 2 and CAN-L is pin 3 (passenger side). From here, connect CAN-H and CAN-L to the shield. More documentation for the shield is available on the  [Seeed Wiki](http://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/).
+
+![Connector B](connector-b.jpg)
+
+Optional Connector B. The green wire is CAN-H, white is CAN-L.
 
 The example program *receive_check* was modified to run at 125 kbps and to handle extended IDs. It is available as *[can_logger](../tree/master/can_logger)*.
 
